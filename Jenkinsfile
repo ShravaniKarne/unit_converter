@@ -2,11 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/ShravaniKarne/unit-converter-pipeline.git'
-            }
-        }
 
         stage('Build Docker Image') {
             steps {
